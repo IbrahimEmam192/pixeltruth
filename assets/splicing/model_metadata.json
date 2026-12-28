@@ -1,0 +1,32 @@
+{
+  "model": "EfficientNet-B4",
+  "task": "binary image forgery detection",
+  "dataset": "DEFACTO Splicing (ZIP-streamed, no extraction)",
+  "img_size": 380,
+  "classes": {
+    "0": "real",
+    "1": "fake"
+  },
+  "norm_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "norm_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "trained_at": "2026-06-02 16:41:23.086688",
+  "best_epoch": 15,
+  "val_accuracy": 0.8373,
+  "val_f1": 0.8395,
+  "test_accuracy": 0.836,
+  "test_f1": 0.8353,
+  "test_auc": 0.9142,
+  "split": {
+    "train": 7000,
+    "val": 1500,
+    "test": 1500
+  }
+}
